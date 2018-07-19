@@ -30,4 +30,7 @@ Run the generator to install the appropriate extensions
       concerns :oai_provider
     end
     ```
-
+    If it complains of amissing concern, add this to the top of routes
+    ```
+    concern :oai_provider, BlacklightOaiProvider::Routes::Provider.new
+    ```
