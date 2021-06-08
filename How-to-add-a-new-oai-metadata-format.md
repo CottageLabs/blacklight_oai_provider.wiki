@@ -1,2 +1,1 @@
-See the documentation in 
-https://github.com/uohull/yet-another-OAI-provider/wiki/How-to-add-a-new-oai-metadata-format
+See the documentation in the _National Institute for Materials Science_ [Materials Data Repository wiki](https://github.com/nims-dpfc/nims-hyrax/wiki/How-to-add-a-new-oai-metadata-format)
